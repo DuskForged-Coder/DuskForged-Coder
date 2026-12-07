@@ -1,4 +1,4 @@
-<h1 align="center">
+<h1 align="">
   <strong><big>ADITYA NARAYAN RAUTARAY</big></strong>
 </h1>
 <p align="center">

@@ -1,5 +1,5 @@
-<h1 align="">
-  <strong><big>ADITYA NARAYAN RAUTARAY</big></strong>
+<h1 align="center">
+  <strong><big>Aditya Narayan Rautaray</big></strong>
 </h1>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Computer+Science+%26+AI%2FML+Student;Software+Developer;Founder+%40+ARYAVAX+Technologies;Building+Ideas+Into+Reality" alt="Typing SVG" />
@@ -25,13 +25,6 @@
     <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
   </a>
 </p>
----
-
-\<p align="center">
-&#x20; \<i>Building technology, exploring ideas, and turning ambitious concepts into reality.\</i>
-\</p>
-
-
 ---
 
 ## 🚄 PROJECT EXPRESS — LIVE FROM GITHUB

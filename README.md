@@ -1,28 +1,34 @@
-# ADITYA NARAYAN RAUTARAY
-
+<h1 align="center">Aditya Narayan Rautaray</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Computer+Science+%26+AI%2FML+Student;Software+Developer;Founder+%40+ARYAVAX+Technologies;Building+Ideas+Into+Reality" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Computer+Science+%26+AI%2FML+Student;Software+Developer;Founder+%40+ARYAVAX+Technologies;Building+Ideas+Into+Reality" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://github.com/DuskForged-Coder">
-    <img src="https://img.shields.io/badge/GitHub-DuskForged--Coder-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-DuskForged--Coder-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/aditya-narayan-rautaray-92b05b272/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
   <a href="mailto:aditya.rautaray2020@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://razorpay.me/@adityanarayanrautaray">
-    <img src="https://img.shields.io/badge/Support%20My%20Work-Donate%20via%20Razorpay-0D6EFD?style=for-the-badge&logo=razorpay&logoColor=white" alt="Donate via Razorpay" />
+    <img src="https://img.shields.io/badge/Support_My_Work-Donate_via_Razorpay-0D6EFD?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay" />
+  </a>
+  <a href="https://www.buymeacoffee.com/adityanarayanrautaray">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
   </a>
 </p>
+---
 
-<script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="adityanarayanrautaray" data-color="#FFDD00" data-emoji=""  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script>
+\<p align="center">
+&#x20; \<i>Building technology, exploring ideas, and turning ambitious concepts into reality.\</i>
+\</p>
+
 
 ---
 

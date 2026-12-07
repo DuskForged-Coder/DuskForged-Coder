@@ -1,4 +1,6 @@
-<h1 align="center">Aditya Narayan Rautaray</h1>
+<h1 align="center">
+  <strong><big>ADITYA NARAYAN RAUTARAY</big></strong>
+</h1>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Computer+Science+%26+AI%2FML+Student;Software+Developer;Founder+%40+ARYAVAX+Technologies;Building+Ideas+Into+Reality" alt="Typing SVG" />
 </p>

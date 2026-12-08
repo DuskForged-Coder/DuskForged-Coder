@@ -260,6 +260,106 @@ A space for technology events, developer activities, workshops, hackathons and f
 
 ## 🛍️ ADITYA'S DIGITAL STORE
 
+
+# 🌌 COSMOS
+### The Universe Across Scientific Scales
+
+<p align="center">
+  <strong>A Multi-Scale Scientific Research Framework</strong>
+  <br/>
+  Exploring Cosmic, Planetary, Chemical & Biological Evolution
+</p>
+
+---
+
+<p align="center">
+  <img src="COSMOS_Cover_v2_1.png" alt="COSMOS — Expanded Research Thesis Cover" width="700"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ARYAVAX%20RESEARCH-COSMOS-00BFFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/EDITION-2.1-64748B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FORMAT-DIGITAL%20PDF-334155?style=for-the-badge" />
+</p>
+
+---
+
+## About the Research
+
+**COSMOS** is an interdisciplinary research thesis proposing a unified scientific framework for exploring the relationships between different scales of natural evolution — from the fundamental structure of the universe to planetary systems, chemical complexity, biological emergence, and evolution.
+
+It brings together ideas from cosmology, physics, astronomy, planetary science, chemistry, biology, and computational research architecture.
+
+## Research Domains
+
+| Domain | Focus |
+|---|---|
+| 🌌 Cosmology | Cosmic structure, expansion and evolution |
+| ⚛️ Fundamental Physics | Particles, quantum concepts and gravity |
+| 🪐 Planetary Science | Planet formation and geoscience |
+| 🧬 Chemistry | Molecular complexity and prebiotic environments |
+| 🌱 Biology | Biological emergence, evolution and ecology |
+| 🧠 Research Architecture | Multi-scale modelling, interfaces and validation |
+
+## What You Will Find Inside
+
+- Scientific background and interdisciplinary foundations
+- Research questions, aims and proposed methodology
+- Multi-scale framework architecture
+- Data, coordinate and temporal considerations
+- Numerical methods and model coupling concepts
+- Scientific visualization considerations
+- Verification, validation and uncertainty analysis
+- Feasibility, limitations, risks and future research directions
+
+## Publication Information
+
+- **Title:** COSMOS — The Universe Across Scientific Scales
+- **Edition:** Expanded Research Thesis 2.1
+- **Author:** Aditya Narayan Rautaray
+- **Organization:** ARYAVAX Technologies
+- **Publication Type:** Research Proposal & Architectural Specification
+- **Format:** Digital PDF
+
+> **Research Status:** COSMOS is a proposed research framework and architectural specification. It is not presented as a completed universe simulator, a peer-reviewed publication, or a report of completed experimental results.
+
+---
+
+## Get the Full Research Thesis
+
+<p align="center">
+  <a href="https://buymeacoffee.com/adityanarayanrautaray/e/607675">
+    <img src="https://img.shields.io/badge/BUY%20THE%20FULL%20THESIS-Explore%20COSMOS-00BFFF?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy the full COSMOS thesis"/>
+  </a>
+</p>
+
+<p align="center">
+  <strong>Support Independent Research.</strong>
+  <br/>
+  Explore the complete expanded edition.
+</p>
+
+---
+
+## About the Author
+
+**Aditya Narayan Rautaray**  
+Founder — ARYAVAX Technologies
+
+Building ideas at the intersection of science, technology, research, and intelligent systems.
+
+**Research & Organization:** ARYAVAX Technologies  
+**Brand Philosophy:** THINK SECURE. BUILD SMARTER.
+
+---
+
+<p align="center">
+  © 2026 ARYAVAX Technologies. All rights reserved.
+  <br/>
+  <em>Explore. Understand. Connect the Scales.</em>
+</p>
+
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=BUILDING+DIGITAL+EXPERIENCES;DEVELOPMENT+%7C+AUTOMATION+%7C+INNOVATION;YOUR+IDEA.+MY+ENGINEERING." alt="Animated Store Heading" />
 </p>
